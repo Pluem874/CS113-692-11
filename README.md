@@ -4,7 +4,7 @@
 # WEEK 1
 
 Basic Variable type / printf / sizeof
-'''c
+```c
 int Variable_type() {
     int a = 1.0; // 4 bytes
     float b = 2.0; // 4 bytes
@@ -16,4 +16,4 @@ int Variable_type() {
     printf("%lf", c);
     printf("%c", d)
 }
-'''
+```
